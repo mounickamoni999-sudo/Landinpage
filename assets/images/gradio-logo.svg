@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 42" role="img" aria-labelledby="title">
+  <title>Gradio logo</title>
+  <defs>
+    <linearGradient id="gradioA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9c53"/>
+      <stop offset="100%" stop-color="#ff6f3d"/>
+    </linearGradient>
+    <linearGradient id="gradioB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4731c8"/>
+      <stop offset="100%" stop-color="#7a57ff"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(2 6)">
+    <rect x="4" y="3" width="12" height="12" rx="3" transform="rotate(45 10 9)" fill="url(#gradioA)"/>
+    <rect x="20" y="15" width="12" height="12" rx="3" transform="rotate(45 26 21)" fill="url(#gradioB)"/>
+    <rect x="20" y="3" width="12" height="12" rx="3" transform="rotate(45 26 9)" fill="url(#gradioA)" opacity=".92"/>
+    <rect x="4" y="15" width="12" height="12" rx="3" transform="rotate(45 10 21)" fill="url(#gradioB)" opacity=".92"/>
+  </g>
+  <text x="46" y="27" fill="#273247" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">gradio</text>
+</svg>

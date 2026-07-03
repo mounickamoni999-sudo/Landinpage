@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 42" role="img" aria-labelledby="title">
+  <title>Gemini logo</title>
+  <defs>
+    <linearGradient id="geminiGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7fd1ff"/>
+      <stop offset="50%" stop-color="#6f7cff"/>
+      <stop offset="100%" stop-color="#b28dff"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 4)" fill="url(#geminiGlow)">
+    <path d="M17 0l3.2 10.8L31 14l-10.8 3.2L17 28l-3.2-10.8L3 14l10.8-3.2L17 0Z"/>
+    <path d="M33 10l1.9 6.3 6.3 1.9-6.3 1.9-1.9 6.3-1.9-6.3-6.3-1.9 6.3-1.9L33 10Z" opacity=".9"/>
+  </g>
+  <text x="54" y="27" fill="#40506a" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Gemini</text>
+</svg>

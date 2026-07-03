@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 42" role="img" aria-labelledby="title">
+  <title>Copilot logo</title>
+  <defs>
+    <linearGradient id="copilotA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15c9ff"/>
+      <stop offset="100%" stop-color="#2f7bff"/>
+    </linearGradient>
+    <linearGradient id="copilotB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7a49ff"/>
+      <stop offset="100%" stop-color="#ff8c54"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 4)">
+    <path d="M18 4c-5.5 0-10 4.5-10 10v6c0 5.5 4.5 10 10 10h8c5.5 0 10-4.5 10-10v-6c0-5.5-4.5-10-10-10h-8Z" fill="url(#copilotA)"/>
+    <path d="M28 4c-5.5 0-10 4.5-10 10v6c0 5.5 4.5 10 10 10h8c5.5 0 10-4.5 10-10v-6c0-5.5-4.5-10-10-10h-8Z" fill="url(#copilotB)" opacity=".95"/>
+    <path d="M18 13c0-2.8 2.2-5 5-5h8c2.8 0 5 2.2 5 5v1.6c0 2.8-2.2 5-5 5h-8c-2.8 0-5-2.2-5-5V13Z" fill="#ffffff" opacity=".92"/>
+  </g>
+  <text x="58" y="27" fill="#293b66" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Copilot</text>
+</svg>
